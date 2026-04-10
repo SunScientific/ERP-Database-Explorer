@@ -1,0 +1,9 @@
+pyodbc
+sqlalchemy
+pandas
+jupyter
+matplotlib
+seaborn
+plotly
+python-dotenv
+ipykernel
